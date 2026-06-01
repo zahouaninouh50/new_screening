@@ -1,0 +1,109 @@
+======================================================================
+                     AML COMPLIANCE SCREENING REPORT
+======================================================================
+Generated At  : 2026-06-01 03:59:19
+Report ID     : 12
+Database      : SQLite Fallback
+----------------------------------------------------------------------
+TARGET PROFILE
+Name          : David Jones
+DOB           : Not Provided
+Nationality   : United States
+Context       : Confirmed Profile: Professional Athlete, Entrepreneur, Tech Professional based in United States. Summary: Transitioned from NFL athlete to careers in entrepreneurship and tech
+----------------------------------------------------------------------
+SCREENING SUMMARY
+Final Risk Score: 90 / 100
+Risk Level      : CRITICAL
+PEP Match       : YES
+Sanction Match  : YES
+----------------------------------------------------------------------
+PEP / SANCTIONS MATCHES
+- Entity Name: David Jones (Score: 100.0%)
+  Datasets   : us_sam_exclusions
+  Details    : No detailed description provided by database.
+- Entity Name: David Jones (Score: 100.0%)
+  Datasets   : us_hhs_exclusions, us_sam_exclusions
+  Details    : (also Datom International)
+- Entity Name: Dave Jones (Score: 95.65%)
+  Datasets   : wd_categories, wd_peps, wikidata, ann_pep_positions
+  Details    : American politician (born 1962)
+- Entity Name: DAVID W JONES (Score: 92.0%)
+  Datasets   : us_nj_med_exclusions, us_hhs_exclusions, us_sam_exclusions
+  Details    : No detailed description provided by database.
+- Entity Name: DAVID D JONES (Score: 92.0%)
+  Datasets   : us_hhs_exclusions, us_sam_exclusions
+  Details    : No detailed description provided by database.
+----------------------------------------------------------------------
+DETECTED ADVERSE MEDIA KEYWORDS
+- Keyword: 'fraud' (+8 pts)
+  Context: ...rts podcast" george gerbo liam griffin district sports ex-nba player damon jones pleads guilty wire fraud 10m betting, poker schemes former nba player assistant coach damon jones arrives brooklyn federal c...
+- Keyword: 'corruption' (+10 pts)
+  Context: ...asketball multi-faceted criminal betting operation vowed hold accountable anyone seeks profit fraud corruption. nypd commissioner jessica tisch said jones traded reputation greed fraud, new york waterfront comm...
+- Keyword: 'guilty' (+7 pts)
+  Context: ...district sports podcast" george gerbo liam griffin district sports ex-nba player damon jones pleads guilty wire fraud 10m betting, poker schemes former nba player assistant coach damon jones arrives brookly...
+- Keyword: 'conspiracy' (+6 pts)
+  Context: ...p damon jones, former nba player coach, pleaded guilty federal court brooklyn two counts wire fraud conspiracy one tied insider betting scheme exploited confidential nba information another involving rigged ill...
+- Keyword: 'fraud' (+8 pts)
+  Context: ...orkshire, denies one charge aiding abetting father's use false instrument. story ex-jjb boss denies fraud charges sir david joneshttpsichef.bbci.co.ukacestandard464mcsmediaimages70571000jpg70571497ddavid.j...
+- Keyword: 'money laundering' (+10 pts)
+  Context: district maine portland man sentenced nine years drug trafficking money laundering united states department justice skip main contenthttpswww.justice.govusao-meprportland-man-sentenc...
+- Keyword: 'laundering' (+8 pts)
+  Context: district maine portland man sentenced nine years drug trafficking money laundering united states department justice skip main contenthttpswww.justice.govusao-meprportland-man-sentenc...
+- Keyword: 'fraud' (+8 pts)
+  Context: ...nt-pleads-guilty-border-patrol-assault march 23, 2026 press release bangor woman pleads guilty bank fraud conspiracyhttpswww.justice.govusao-meprbangor-woman-pleads-guilty-bank-fraud-conspiracy nichole kel...
+- Keyword: 'terrorism' (+10 pts)
+  Context: ...elder justicehttpswww.justice.govusao-meelder-justice anti-terrorismhttpswww.justice.govusao-meanti-terrorism hate crimeshttpswww.justice.govusao-mehatecrimes protecting houses worshiphttpswww.justice.govusao-...
+- Keyword: 'guilty' (+7 pts)
+  Context: ...ero-award-detective-sergeant-dayerrick-ireland may 20, 2026 press release thomaston resident pleads guilty border patrol assaulthttpswww.justice.govusao-meprthomaston-resident-pleads-guilty-border-patrol-as...
+- Keyword: 'investigation' (+5 pts)
+  Context: ...actions involving gary prolman, esq. 39,000 transactions involving michael paul. case results joint investigation conducted u.s. drug enforcement administration, federal bureau investigation, portland police depar...
+- Keyword: 'conspiracy' (+6 pts)
+  Context: ...eads guilty bank fraud conspiracyhttpswww.justice.govusao-meprbangor-woman-pleads-guilty-bank-fraud-conspiracy nichole kelley, 46, also travelled banks outside maine impersonate customers. march 4, 2026 image 1...
+- Keyword: 'money laundering' (+10 pts)
+  Context: ...t seq. 14 page 15 22httpsstatic01.nyt.compackagesflashmultimediaiconstransparent.png 53. count four money laundering conspiracy allegations contained paragraphs one 46 realleged incorporated fully set forth paragraph...
+- Keyword: 'laundering' (+8 pts)
+  Context: ...14 page 15 22httpsstatic01.nyt.compackagesflashmultimediaiconstransparent.png 53. count four money laundering conspiracy allegations contained paragraphs one 46 realleged incorporated fully set forth paragraph...
+- Keyword: 'fraud' (+8 pts)
+  Context: ...ment unless otherwise indicated 1. beginning least 2019, defendants co-conspirators engaged complex fraud scheme rig, cheat illegal poker games eastern district new york throughout united states "rigged po...
+- Keyword: 'fraudulent' (+8 pts)
+  Context: ...doe 1, john doe 2, john doe 3 john doe 4, obtain money property victims means one materially false fraudulent pretenses, representations promises, purpose executing scheme artifice, transmit cause transmitted...
+- Keyword: 'indictment' (+8 pts)
+  Context: ...region todays paperhttpswww.nytimes.comsectiontodayspaper advertisement skip advertisementafter-top indictment alleging participation rigged illegal poker games page 1 22httpsstatic01.nyt.compackagesflashmultim...
+- Keyword: 'convicted' (+9 pts)
+  Context: ...18, united states code, section 981a1c title 28, united states code, section 2461c, require person convicted offense forfeit property, real personal, constituting, derived proceeds obtained directly indirectl...
+- Keyword: 'conviction' (+9 pts)
+  Context: ...forfeiture allegation count one united states hereby gives notice defendants charged count one upon conviction offense, government will seek forfeiture accordance title 18, united states code, section 981a1c ti...
+- Keyword: 'conspiracy' (+6 pts)
+  Context: ...ed shuffling machine john doe 7 defendants wanted use illegal poker games. 47. count one wire fraud conspiracy allegations contained paragraphs one 46 realleged incorporated fully set forth paragraph. 48. april...
+- Keyword: 'extortion' (+8 pts)
+  Context: ..., section 1957a. title 18, united states code, sections 1956h 3551 et seq. 55. count five hobbs act extortion conspiracy john doe 5 allegations contained paragraphs one 46 realleged incorporated fully set fort...
+----------------------------------------------------------------------
+LLM ANTI-HOMONYM & RESOLUTION DETAILS
+Source 1: Ex-NBA player Damon Jones pleads guilty to wire fraud in $10M betting, poker schemes (https://www.washingtontimes.com/news/2026/apr/28/ex-nba-player-damon-jones-pleads-guilty-wire-fraud-10m-betting-poker)
+Resolution Decision: FALSE POSITIVE (Homonym)
+Demographic & Rationale Analysis: The article refers to Damon Jones, a former NBA player, who pleaded guilty to wire fraud in a $10M betting and poker scheme. This does not match the target profile of David Jones, a professional athlete, entrepreneur, and tech professional in the United States.
+Adverse Content Finding: YES (Severity: 8/10)
+Risk Explanation: The article involves serious financial crimes, including wire fraud and money laundering, which pose a significant risk. However, since the article refers to a different individual, the risk is not directly associated with the target profile.
+
+Source 2: Ex-JJB Sports boss Sir David Jones 'fooled everyone' - BBC News (https://www.bbc.com/news/uk-england-leeds-27049714)
+Resolution Decision: FALSE POSITIVE (Homonym)
+Demographic & Rationale Analysis: The article refers to Sir David Jones, a retail mogul and former executive chairman of JJB Sports in the UK, who is accused of making false market statements and using a false instrument. This does not match the target profile of David Jones, a professional athlete, entrepreneur, and tech professional in the United States.
+Adverse Content Finding: YES (Severity: 8/10)
+Risk Explanation: The article involves serious financial crimes, including forgery and making false statements, which poses a significant risk. However, it is not related to the target individual.
+
+Source 3: Portland Man Sentenced to Over Nine Years For Drug Trafficking and Money Laundering (https://www.justice.gov/usao-me/pr/portland-man-sentenced-over-nine-years-drug-trafficking-and-money-laundering)
+Resolution Decision: FALSE POSITIVE (Homonym)
+Demographic & Rationale Analysis: The article refers to a David Jones who is involved in drug trafficking and money laundering, which does not match the target profile of a professional athlete, entrepreneur, and tech professional in the United States.
+Adverse Content Finding: YES (Severity: 8/10)
+Risk Explanation: The article details a serious financial crime (money laundering) which poses a significant risk, but it is not related to the target individual.
+
+Source 4: Indictment Alleging Participation in Rigged Illegal Poker Games - The New York Times (https://www.nytimes.com/interactive/2025/10/23/nyregion/nba-illegal-poker-games-indictment.html)
+Resolution Decision: FALSE POSITIVE (Homonym)
+Demographic & Rationale Analysis: The article mentions a Damon Jones, also known as 'Dee Jones', who is involved in a rigged illegal poker game scheme, which does not match the target profile of David Jones, a professional athlete, entrepreneur, and tech professional in the United States.
+Adverse Content Finding: YES (Severity: 8/10)
+Risk Explanation: The article details a serious financial crime involving a rigged poker scheme, which poses a significant risk. However, since the individual in the article is a homonym and not the target David Jones, the risk is not directly associated with the target.
+
+
+======================================================================
+END OF REPORT
+======================================================================

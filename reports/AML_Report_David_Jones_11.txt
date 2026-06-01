@@ -1,0 +1,149 @@
+======================================================================
+                     AML COMPLIANCE SCREENING REPORT
+======================================================================
+Generated At  : 2026-06-01 03:53:25
+Report ID     : 11
+Database      : SQLite Fallback
+----------------------------------------------------------------------
+TARGET PROFILE
+Name          : David Jones
+DOB           : Not Provided
+Nationality   : United States
+Context       : Confirmed Profile: Assistant Director, Actor based in United States. Summary: Known for work on Apocalypse Now and The Final Countdown
+----------------------------------------------------------------------
+SCREENING SUMMARY
+Final Risk Score: 90 / 100
+Risk Level      : CRITICAL
+PEP Match       : YES
+Sanction Match  : YES
+----------------------------------------------------------------------
+PEP / SANCTIONS MATCHES
+- Entity Name: David Jones (Score: 100.0%)
+  Datasets   : us_sam_exclusions
+  Details    : No detailed description provided by database.
+- Entity Name: David Jones (Score: 100.0%)
+  Datasets   : us_hhs_exclusions, us_sam_exclusions
+  Details    : (also Datom International)
+- Entity Name: Dave Jones (Score: 95.65%)
+  Datasets   : wikidata, wd_categories, ann_pep_positions, wd_peps
+  Details    : American politician (born 1962)
+- Entity Name: DAVID W JONES (Score: 92.0%)
+  Datasets   : us_hhs_exclusions, us_nj_med_exclusions, us_sam_exclusions
+  Details    : No detailed description provided by database.
+- Entity Name: DAVID D JONES (Score: 92.0%)
+  Datasets   : us_hhs_exclusions, us_sam_exclusions
+  Details    : No detailed description provided by database.
+----------------------------------------------------------------------
+DETECTED ADVERSE MEDIA KEYWORDS
+- Keyword: 'fraud' (+8 pts)
+  Context: david jones assistant attorney general, medicaid fraud control unit little rock, arkansas, united states, us 492 connections, 495 followers love working e...
+- Keyword: 'prosecution' (+7 pts)
+  Context: ...s assign, monitor, evaluate criminal civil investigations involving gathering evidence apprehension prosecution persons suspected violating law perform complex, sensitive criminal, civil, personnel investigation...
+- Keyword: 'investigation' (+5 pts)
+  Context: david jones bureau investigation commander riverside, california, united states, us 231 connections, 236 followers experienced leade...
+- Keyword: 'fraud' (+8 pts)
+  Context: ...ight, trademark, trade secret, intersection ip antitrustand areas federal law, including securities fraud, tax matters, mass torts. judge omalley lectures regularly various ip topics, including importance...
+- Keyword: 'prosecution' (+7 pts)
+  Context: ...w school, practiced law firm finnegan, henderson, farabow, garrett, dunner llp, now finnegan patent prosecution litigation. clerked judge richard linn u.s. court appeals federal circuit. clerking, entered academ...
+- Keyword: 'fraud' (+8 pts)
+  Context: ...ed two years three months one year six months prison, respectively, following guilty pleas kickback fraud conspiracy, among charges. according court documents evidence presented trial, moss part-owner ceo...
+- Keyword: 'fraudulent' (+8 pts)
+  Context: office public affairs three men sentenced 54m fraudulent prescriptions scheme united states department justice skip main contenthttpswww.justice.govarchives...
+- Keyword: 'bribery' (+8 pts)
+  Context: ...er 14, 2023 immediate release office public affairs three men sentenced today connection 54 million bribery kickback scheme involving tricare, federal program provides health insurance benefits active duty r...
+- Keyword: 'prosecuted' (+7 pts)
+  Context: ...e. trial attorneys devon helfmeyer, clayton solomon, katie rookard criminal divisions fraud section prosecuted case. fraud section leads criminal divisions efforts combat health care fraud health care fraud str...
+- Keyword: 'conviction' (+9 pts)
+  Context: ...david byron copeland, 55, tallahassee, florida, sentenced four years three months prison following conviction trial june paying receiving health care kickbacks. james wesley moss, 60, huntsville, alabama, mich...
+- Keyword: 'guilty' (+7 pts)
+  Context: ...yers, florida, sentenced two years three months one year six months prison, respectively, following guilty pleas kickback fraud conspiracy, among charges. according court documents evidence presented trial,...
+- Keyword: 'investigation' (+5 pts)
+  Context: ...ovcriminal criminal criminal fraud sectionhttpswww.justice.govcriminalcriminal-fraud federal bureau investigation fbihttpwww.fbi.gov criminal investigative division fbihttpwww.fbi.govabout-usten-years-after-the-fb...
+- Keyword: 'kickback' (+7 pts)
+  Context: ...023 immediate release office public affairs three men sentenced today connection 54 million bribery kickback scheme involving tricare, federal program provides health insurance benefits active duty retired se...
+- Keyword: 'conspiracy' (+6 pts)
+  Context: ...years three months one year six months prison, respectively, following guilty pleas kickback fraud conspiracy, among charges. according court documents evidence presented trial, moss part-owner ceo florida pha...
+- Keyword: 'money laundering' (+10 pts)
+  Context: ...ompliance, federal false claims act, civil criminal rico, securities financial fraud, international money laundering, supply-chain compliance, including uyghur forced labor prevention act uflpa, cross-border issues l...
+- Keyword: 'laundering' (+8 pts)
+  Context: ...nce, federal false claims act, civil criminal rico, securities financial fraud, international money laundering, supply-chain compliance, including uyghur forced labor prevention act uflpa, cross-border issues l...
+- Keyword: 'fraud' (+8 pts)
+  Context: ...tions, audit committees, boards, executives, high-net-worth individuals matters involving corporate fraud, foreign bribery, economic sanctions compliance, federal false claims act, civil criminal rico, sec...
+- Keyword: 'corruption' (+10 pts)
+  Context: ...sanctions enforcement, transnational organized crime, healthcare fraud, civil criminal rico, public corruption, gaming law. david also served counselor attorney general united states advised doj's top criminal...
+- Keyword: 'corrupt' (+8 pts)
+  Context: ...ificant national cross-border matters initiatives involving corporate criminal enforcement, foreign corrupt practices act fcpa, securities accounting fraud, bank secrecy act bsa, cybercrime cryptocurrencies,...
+- Keyword: 'bribery' (+8 pts)
+  Context: ...mmittees, boards, executives, high-net-worth individuals matters involving corporate fraud, foreign bribery, economic sanctions compliance, federal false claims act, civil criminal rico, securities financial...
+- Keyword: 'sanctions' (+10 pts)
+  Context: ...executives, high-net-worth individuals matters involving corporate fraud, foreign bribery, economic sanctions compliance, federal false claims act, civil criminal rico, securities financial fraud, internationa...
+- Keyword: 'prosecuted' (+7 pts)
+  Context: ...torney ausa united states attorney's office district columbia, conducted grand jury investigations, prosecuted broad range criminal matters, argued appeals. david also defended federal agencies officials comple...
+- Keyword: 'prosecution' (+7 pts)
+  Context: ...nking positions justice department's criminal division. senior leadership roles, led investigation, prosecution, coordination doj's significant national cross-border matters initiatives involving corporate crimi...
+- Keyword: 'extradition' (+8 pts)
+  Context: ...pply-chain compliance, including uyghur forced labor prevention act uflpa, cross-border issues like extradition, asset forfeiture, mutual legal assistance. deep diverse experience advising clients consequential...
+- Keyword: 'investigation' (+5 pts)
+  Context: ...reasury office inspector general oig bureau industry security bis internal revenue service criminal investigation irs-ci federal trade commission ftc fda office criminal investigations fda-oci department homeland...
+- Keyword: 'fraud' (+8 pts)
+  Context: ...s paragraphs 176 177 emphasis added 176. jones continued, people just instinctively know theres lot fraud going took year sandy hook come grips fact whole thing fake. mean, even couldnt believe knew jumped...
+- Keyword: 'fraudulent' (+8 pts)
+  Context: ...common law punitive damages, explaining reasoning follows basis jurys finding defendant plaintiffs fraudulent misrepresentation claim, trial court satisfied plaintiff proven appendix c 86a reckless indifferenc...
+- Keyword: 'corruption' (+10 pts)
+  Context: ..., substantial, shock sense justice compel conclusion jury influenced partiality, prejudice, mistake corruption, instead falls within necessarily uncertain limits just damages determined jury. jury discharged ob...
+- Keyword: 'sanctions' (+10 pts)
+  Context: ...media defendant acts unrelated third parties andor c permit award punitive damages premised solely sanctions. whether standards require showing serious threat administration justice lesser sanctions suffice....
+- Keyword: 'sanctioned' (+10 pts)
+  Context: ...ta, 2 jones harassed, intimidated, threatened one plaintiffs counsel june 14, 2019 broadcast, court sanctioned jones defendants depriving appendix b 11a opportunity pursue special motions dismiss. id., 346-47,...
+- Keyword: 'prosecution' (+7 pts)
+  Context: ...aintiffs happened find law office six years sandy hook shootings. collective belief joness side, 13 prosecution jones orchestrated motivated revenge support donald trumps successful campaign hillary clinton 2016...
+- Keyword: 'indictment' (+8 pts)
+  Context: ...ces. fifth amendment person shall held answer capital, otherwise infamous crime, unless presentment indictment grand jury, except cases arising land naval forces, militia, actual service time war public danger...
+- Keyword: 'conviction' (+9 pts)
+  Context: ...signated highly confidential-attorneys eyes defendants acknowledge motion depose left definite firm conviction mistake committed. internal quotation marks omitted. fernwood realty, llc v. aerocision, llc, 166 c...
+- Keyword: 'investigation' (+5 pts)
+  Context: ...blic figures plaintiff william aldenberg wasis law enforcement official fbi site sandy hook leading investigation complaint, 28. federal law enforcement official, aldenberg unquestionably public figure. st. amant...
+- Keyword: 'conspiracy' (+6 pts)
+  Context: ...turn fueled public concerns public given false incomplete information, ultimately gave rise broader conspiracy theories event. jones urged listeners investigate rather rely politically motivated mainstream medi...
+----------------------------------------------------------------------
+LLM ANTI-HOMONYM & RESOLUTION DETAILS
+Source 1: David Jones - Assistant Attorney General, Medicaid Fraud Control Unit - Arkansas Attorney General (https://www.linkedin.com/in/david-jones-4b477817)
+Resolution Decision: FALSE POSITIVE (Homonym)
+Demographic & Rationale Analysis: The article refers to a David Jones who is an Assistant Attorney General in Arkansas, which does not match the target profile of an Assistant Director and Actor in the United States, known for work on Apocalypse Now and The Final Countdown.
+Adverse Content Finding: NO (Severity: 0/10)
+Risk Explanation: No adverse media or financial crimes were found in the article, and the individual's profession and context do not match the target profile.
+
+Source 2: David Jones - Bureau of Investigation Commander - Riverside County District Attorney's Office (https://www.linkedin.com/in/david-jones-405773103)
+Resolution Decision: FALSE POSITIVE (Homonym)
+Demographic & Rationale Analysis: The article refers to a David Jones who is a Bureau of Investigation Commander, which does not match the TARGET individual's profession as an Assistant Director and Actor. The country matches as the United States, but the context and profession are different.
+Adverse Content Finding: NO (Severity: 0/10)
+Risk Explanation: No adverse media or financial crimes were found in the article. The individual in the article has a different profession and context than the TARGET individual.
+
+Source 3: David Jones (https://fedsoc.org/bio/david-jones-11)
+Resolution Decision: FALSE POSITIVE (Homonym)
+Demographic & Rationale Analysis: The article refers to a David Jones who is the Executive Director of the High Tech Inventors Alliance, which does not match the TARGET INDIVIDUAL CONFIRMED PROFILE of an Assistant Director and Actor known for work on Apocalypse Now and The Final Countdown.
+Adverse Content Finding: NO (Severity: 0/10)
+Risk Explanation: No adverse media or financial crimes were found in the article, and the individual mentioned does not match the target profile.
+
+Source 4: Three Men Sentenced for $54M Fraudulent Prescriptions Scheme (https://www.justice.gov/archives/opa/pr/three-men-sentenced-54m-fraudulent-prescriptions-scheme)
+Resolution Decision: FALSE POSITIVE (Homonym)
+Demographic & Rationale Analysis: The article mentions a David, but his profession and context do not match the TARGET individual's profile as an Assistant Director and Actor, known for work on Apocalypse Now and The Final Countdown. Instead, the article refers to a David Byron Copeland involved in a $54M fraudulent prescriptions scheme.
+Adverse Content Finding: YES (Severity: 8/10)
+Risk Explanation: The article involves a significant financial crime, a $54M bribery and kickback scheme, which poses a high risk. However, it does not relate to the TARGET individual due to the homonym.
+
+Source 5: David C. Rybicki | People | K&L Gates (https://www.klgates.com/lawyers/david-c-rybicki)
+Resolution Decision: FALSE POSITIVE (Homonym)
+Demographic & Rationale Analysis: The article refers to David C. Rybicki, a lawyer and co-leader of the firm's white collar defense investigations practice group, which does not match the target profile of David Jones, an Assistant Director and Actor from the United States.
+Adverse Content Finding: NO (Severity: 0/10)
+Risk Explanation: No adverse media or risk indicators were found in the article related to the target profile.
+
+Source 6: [PDF] PetitiOn - Supreme Court of the United States (https://www.supremecourt.gov/DocketPDF/25/25-268/373909/20250905173307097_No.%2025-%20Petition.pdf)
+Resolution Decision: FALSE POSITIVE (Homonym)
+Demographic & Rationale Analysis: The article mentions a person named David Wheeler, not David Jones, and the context does not match the TARGET CONFIRMED PROFILE of an Assistant Director and Actor from the United States, known for work on Apocalypse Now and The Final Countdown.
+Adverse Content Finding: NO (Severity: 0/10)
+Risk Explanation: No adverse media or financial crimes were found in the article related to the TARGET INDIVIDUAL.
+
+
+======================================================================
+END OF REPORT
+======================================================================

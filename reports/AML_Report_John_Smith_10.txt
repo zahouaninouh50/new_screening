@@ -1,0 +1,51 @@
+======================================================================
+                     AML COMPLIANCE SCREENING REPORT
+======================================================================
+Generated At  : 2026-06-01 03:48:51
+Report ID     : 10
+Database      : SQLite Fallback
+----------------------------------------------------------------------
+TARGET PROFILE
+Name          : John Smith
+DOB           : Not Provided
+Nationality   : England
+Context       : Confirmed Profile: English Explorer and Soldier based in England. Summary: Early leader of the Jamestown Colony, played a key role in the founding of the first permanent English settlement in North America, and had interactions with Native American tribes, including the Powhatans.
+----------------------------------------------------------------------
+SCREENING SUMMARY
+Final Risk Score: 58 / 100
+Risk Level      : HIGH
+PEP Match       : YES
+Sanction Match  : YES
+----------------------------------------------------------------------
+PEP / SANCTIONS MATCHES
+- Entity Name: John Smith, Baron Kirkhill (Score: 100.0%)
+  Datasets   : wikidata, wd_peps, ann_pep_positions
+  Details    : British politician (born 1930)
+- Entity Name: John Smith (Score: 100.0%)
+  Datasets   : wikidata, everypolitician, wd_categories, wd_peps, ann_pep_positions
+  Details    : Welsh Labour Party politician (born 1951)
+- Entity Name: John Smith (Score: 100.0%)
+  Datasets   : kp_rusi_reports
+  Details    : The associated e-mail address on p. 565 of the UN Panel of Experts March 2024 Report is partially censored.
+- Entity Name: Joan Smith (Score: 90.0%)
+  Datasets   : wikidata
+  Details    : English novelist, journalist and human rights activist
+- Entity Name: Simon Smith (Score: 85.19%)
+  Datasets   : wikidata, wd_peps, wd_categories
+  Details    : British diplomat
+----------------------------------------------------------------------
+DETECTED ADVERSE MEDIA KEYWORDS
+- Keyword: 'arrested' (+8 pts)
+  Context: ...settlers sailed england aboard three ships december 1606. four-month sea voyage, expedition leaders arrested smith planning mutiny imprisoned decks shackles. ships reached virginia april 1607 settlers opened...
+----------------------------------------------------------------------
+LLM ANTI-HOMONYM & RESOLUTION DETAILS
+Source 1: John Smith: Facts, Life & Pocahontas - History.com (https://www.history.com/articles/john-smith)
+Resolution Decision: MATCHED (Not Homonym)
+Demographic & Rationale Analysis: The article refers to John Smith, an English explorer and soldier, which matches the target confirmed profile. The context of the article, including his role in the founding of Jamestown and interactions with Native American tribes, aligns with the target's profile.
+Adverse Content Finding: NO (Severity: 0/10)
+Risk Explanation: No adverse media or financial crimes were found in the article, indicating a low risk.
+
+
+======================================================================
+END OF REPORT
+======================================================================
