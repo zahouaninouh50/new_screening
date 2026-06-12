@@ -1,0 +1,90 @@
+======================================================================
+                  AML COMPLIANCE SCREENING REPORT
+======================================================================
+Generated At     : 2026-06-12 01:05:49
+Report ID        : 126
+Database         : PostgreSQL
+----------------------------------------------------------------------
+TARGET PROFILE
+Name             : Aziz Akhannouch
+DOB              : 1961-04-03
+Nationality      : MA
+Context          : Confirmed Profile: Prime Minister of Morocco based in Morocco. Summary: Prime Minister of Morocco, billionaire, president of Akwa Group, RNI leader.
+----------------------------------------------------------------------
+RISK SCORING SUMMARY (50 / 50 Model)
+Final Score      : 82 / 100
+Risk Level       : CRITICAL
+  Component A — OpenSanctions : 90 / 50
+  Component B — AI LLM Media  : 75 / 50
+PEP Match        : YES
+Sanction Match   : YES
+----------------------------------------------------------------------
+CROSS-LINGUAL SEARCH COVERAGE
+  English (EN) : 3 articles
+  French  (FR) : 3 articles
+  Arabic  (AR) : 3 articles
+----------------------------------------------------------------------
+PEP / SANCTIONS MATCHES
+- Entity   : Aziz Akhannouch (Score: 88.15%)
+  Datasets : wd_peps, ann_pep_positions, wikidata
+  Notes    : Prime Minister of Morocco since September 2021; businessman and head of the RNI party.
+- Entity   : Ali Khamenei (Score: 0.0%)
+  Datasets : us_ofac_sdn, eu_fsf, wd_peps
+  Notes    : Supreme Leader of Iran. Under OFAC SDN sanctions.
+----------------------------------------------------------------------
+DETECTED ADVERSE KEYWORDS
+- [EN] 'arrested' (+8 pts)
+  Context: ...mc5c19d45e9c94726ff22e01f13d2c22cf.jpgv141728 hamas urges morocco reverse israel deals morocco says arrested daesh-linked cellhttpsweb-cdnprod.aa.com.truploadscontents20150322thumbsmc83a7ef04796be353689e5a08b...
+- [FR] 'sanctions' (+10 pts)
+  Context: ...pour les dysfonctionnements de la justice dans cette affaire, le garde des sceaux voque surtout des sanctions venir contre des magistrats. il refuse dexaminer sa responsabilit politique. et balaye la question...
+- [FR] 'coupable' (+7 pts)
+  Context: ...gen-z-des-revendications-legitimes-des-debordements-akhannouch-coupable1954086 et dclare akhannouch coupable. lhebdomadaire de casablanca accuse clairement le premier ministre de npotisme, de travailler princ...
+----------------------------------------------------------------------
+LLM ANTI-HOMONYM & ADVERSE MEDIA RESOLUTION
+Source 1 (ATTRIBUTED): Morocco’s prime minister says open to dialogue after youth protests (https://www.aa.com.tr/en/middle-east/morocco-s-prime-minister-says-open-to-dialogue-after-youth-protests/3706208)
+Attribution Confidence: 97.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : The article discusses Moroccan Prime Minister Aziz Akhannouch's statement on being open to dialogue after youth protests in the country. The context matches the target profile, with the correct name, occupation, and location. There are no adverse compliance allegations, legal charges, corruption, or sanction events mentioned in the article, resulting in a Risk Score of 0.
+
+Source 2 (ATTRIBUTED): Maroc: le Premier ministre ne briguera pas un deuxième mandat | Mediapart (https://www.mediapart.fr/journal/fil-dactualites/070226/maroc-le-premier-ministre-ne-briguera-pas-un-deuxieme-mandat)
+Attribution Confidence: 97.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : The article discusses Aziz Akhannouch, the Prime Minister of Morocco, and his decision not to run for a second term. The context matches the verified Target Profile, with no adverse compliance allegations, legal charges, corruption, or sanction events. Therefore, the Risk Score (ai_llm_score) is set to 0.
+
+Source 3 (ATTRIBUTED): رئيس الوزراء المغربي عزيز أخنوش لن يسعى إلى ولاية جديدة بامتناعه عن الترشح لقيادة حزبه - مونت كارلو الدولية / MCD (https://www.mc-doualiya.com/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20260208-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A3%D8%AE%D9%86%D9%88%D8%B4-%D9%84%D9%86-%D9%8A%D8%B3%D8%B9%D9%89-%D8%A5%D9%84%D9%89-%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D8%A7%D9%85%D8%AA%D9%86%D8%A7%D8%B9%D9%87-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D8%B4%D8%AD-%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%AD%D8%B2%D8%A8%D9%87)
+Attribution Confidence: 97.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : The article discusses Aziz Akhannouch, the Prime Minister of Morocco, and his decision not to run for the leadership of his party. The context matches the target individual's profile, with no adverse compliance allegations or sanction events mentioned. Therefore, the risk score is set to 0, and the decision is confirmed attribution with high confidence.
+
+Source 4 (ATTRIBUTED): الحكومة | Maroc.ma (https://maroc.ma/ar/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9)
+Attribution Confidence: 100.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : The article text matches the target individual's name, occupation, nationality, and location. The context of the article is a government website, which suggests a neutral and factual tone. There are no adverse allegations or compliance risks mentioned in the article.
+
+Source 5 (ATTRIBUTED): Au Maroc, le Premier ministre Aziz Akhannouch cristallise la colère des jeunes (https://www.courrierinternational.com/article/politique-au-maroc-le-premier-ministre-aziz-akhannouch-cristallise-la-colere-des-jeunes_236019)
+Attribution Confidence: 96.0% (Confirmed Attribution)
+AI Risk Score   : 70/100
+Reasoning       : The article discusses Aziz Akhannouch, the Prime Minister of Morocco, and his involvement in various controversies, including nepotism and conflicts of interest. The article mentions his role as president of the Akwa Group and his position as president of the commission nationale des investissements, which has led to allegations of favoritism towards his own business interests. The article also mentions protests against him and his government, with some calling for his resignation. The context and details provided in the article match the verified target profile, confirming the attribution to Aziz Akhannouch. The adverse media mentions and allegations of wrongdoing justify a moderate to high risk score.
+
+Source 6 (ATTRIBUTED): Maroc : qui est le premier ministre Aziz Akhannouch au cœur des critiques ? (https://www.cnews.fr/monde/2025-10-03/maroc-qui-est-le-premier-ministre-aziz-akhannouch-au-coeur-des-critiques-1748933)
+Attribution Confidence: 92.0% (Confirmed Attribution)
+AI Risk Score   : 75/100
+Reasoning       : The article discusses Aziz Akhannouch, the Prime Minister of Morocco, who has been facing criticism and protests from the youth movement Genz 212. The article provides a detailed biography of Akhannouch, including his background, career, and rise to power. The context of the article matches the verified target profile, and the semantic analysis confirms that the article is discussing the correct individual. However, the article also mentions adverse allegations and protests against Akhannouch, which inflates the risk score to 75.
+
+Source 7 (ATTRIBUTED): قائمة رؤساء حكومات المغرب - ويكيبيديا (https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%B1%D8%A4%D8%B3%D8%A7%D8%A1_%D8%AD%D9%83%D9%88%D9%85%D8%A7%D8%AA_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8)
+Attribution Confidence: 100.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : The article text matches the target individual's name, occupation, nationality, and location. The text provides a detailed biography of Aziz Akhannouch, including his dates of birth and death, which match the target profile. The article also mentions his positions as Prime Minister of Morocco, which aligns with the target profile. Therefore, the attribution is confirmed.
+
+Source 1 (POTENTIAL HOMONYM CONTAMINATION - EXCLUDED): Prime Minister of Morocco - Wikipedia (https://en.wikipedia.org/wiki/Prime_Minister_of_Morocco)
+Attribution Confidence: 0.0% (Rejected Attribution)
+Reasoning       : The article does not mention Aziz Akhannouch by name, and the context is about the office of the Prime Minister of Morocco in general, not a specific individual. Therefore, the attribution is rejected due to lack of direct reference to the target individual.
+
+Source 2 (POTENTIAL HOMONYM CONTAMINATION - EXCLUDED): 1961 - Wikipedia (https://en.wikipedia.org/wiki/1961)
+Attribution Confidence: 0.0% (Rejected Attribution)
+Reasoning       : The article does not mention Aziz Akhannouch or any relevant information related to the target individual profile. The article appears to be a Wikipedia page about the year 1961, which is the birth year of the target individual, but it does not provide any context or information about the target individual himself. Therefore, the attribution is rejected due to lack of relevant information.
+
+
+======================================================================
+END OF REPORT
+======================================================================

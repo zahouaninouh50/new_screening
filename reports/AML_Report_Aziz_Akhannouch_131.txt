@@ -1,0 +1,94 @@
+======================================================================
+                  AML COMPLIANCE SCREENING REPORT
+======================================================================
+Generated At     : 2026-06-12 02:13:15
+Report ID        : 131
+Database         : PostgreSQL
+----------------------------------------------------------------------
+TARGET PROFILE
+Name             : Aziz Akhannouch
+DOB              : 1961-04-03
+Nationality      : MA
+Context          : Confirmed Profile: Prime Minister of Morocco based in Morocco. Summary: Prime Minister of Morocco, billionaire, president of Akwa Group, RNI leader.
+----------------------------------------------------------------------
+RISK SCORING SUMMARY (50 / 50 Model)
+Final Score      : 37 / 100
+Risk Level       : MEDIUM
+  Component A — OpenSanctions : 35.0 / 50
+  Component B — AI LLM Media  : 40 / 50
+PEP Match        : YES
+Sanction Match   : NO
+----------------------------------------------------------------------
+CROSS-LINGUAL SEARCH COVERAGE
+  English (EN) : 3 articles
+  French  (FR) : 3 articles
+  Arabic  (AR) : 3 articles
+----------------------------------------------------------------------
+PEP / SANCTIONS MATCHES
+- Entity   : Aziz Akhannouch (Score: 100.0%)
+  Datasets : 
+  Notes    : Prime Minister of Morocco, billionaire, president of Akwa Group, RNI leader.
+----------------------------------------------------------------------
+DETECTED ADVERSE KEYWORDS
+- [EN] 'fraud' (+8 pts)
+  Context: ...eview various definitions corruption classification various forms corruption bribery, embezzlement, fraud extortion, paper presents two alternative theories corruption "extractive" "redistributive" order i...
+- [EN] 'corruption' (+10 pts)
+  Context: open menujavascript home publicationspublications cmi working paper 1999 political corruption introduction issues inge amundsenstaffinge-amundsen 1999 bergen chr. michelsen institute cmi workin...
+- [EN] 'bribery' (+8 pts)
+  Context: ...rs involved. addition review various definitions corruption classification various forms corruption bribery, embezzlement, fraud extortion, paper presents two alternative theories corruption "extractive" "re...
+- [EN] 'embezzlement' (+10 pts)
+  Context: ...ed. addition review various definitions corruption classification various forms corruption bribery, embezzlement, fraud extortion, paper presents two alternative theories corruption "extractive" "redistributive"...
+- [EN] 'extortion' (+8 pts)
+  Context: ...various definitions corruption classification various forms corruption bribery, embezzlement, fraud extortion, paper presents two alternative theories corruption "extractive" "redistributive" order illustrate...
+- [FR] 'corruption' (+10 pts)
+  Context: ..."akwa group". political career generally characterized several controversies, including accusations corruption negative relations press.4citenote-5-45citenote-0-5 akhannouch's government characterized inflation...
+- [EN] 'prosecution' (+7 pts)
+  Context: ...boycott companies.61citenote-1-61 telquelwikitelquel "telquel" attributed comments relation arrest prosecution moroccan youtuber published video criticizing king mohammed vi's speeches.61citenote-1-6162citenote...
+----------------------------------------------------------------------
+LLM ANTI-HOMONYM & ADVERSE MEDIA RESOLUTION
+Source 1 (ATTRIBUTED): Morocco's King Mohammed VI appoints billionaire fuel tycoon Aziz ... (https://www.facebook.com/alarabiya.english/videos/moroccos-king-names-businessman-aziz-akhannouch-to-lead-new-government/1261676527635863)
+Attribution Confidence: 98.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : The article text matches the target individual profile with high confidence. The name 'Aziz Akhannouch' and occupation 'Prime Minister' match exactly. The location 'Morocco' also matches, and the mention of 'billionaire fuel tycoon' aligns with the target's known biography. Since there are no adverse compliance allegations, the Risk Score is set to 0.
+
+Source 2 (ATTRIBUTED): Aziz Akhannouch - عزيز أخنوش (@AzizAkhannouch) - Photos (https://www.facebook.com/AzizAkhannouch/photos)
+Attribution Confidence: 96.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : The article text matches the target individual profile with high confidence, mentioning Aziz Akhannouch as a Moroccan citizen and the head of government in Morocco, which aligns with his role as Prime Minister. The absence of any adverse allegations or compliance issues results in a risk score of 0.
+
+Source 3 (ATTRIBUTED): عزيز أخنوش - ويكيبيديا (https://ar.wikipedia.org/wiki/%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A3%D8%AE%D9%86%D9%88%D8%B4)
+Attribution Confidence: 97.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : The article text matches the target profile with high confidence, including the name, occupation, and nationality. The extracted DOB and nationality also match the verified profile. There are no adverse compliance allegations or sanction events mentioned in the article, resulting in a risk score of 0.
+
+Source 4 (ATTRIBUTED): Qui est Aziz Akhannouch, le nouveau Premier ministre ? - YouTube (https://www.youtube.com/watch?v=biuBDtgmcik)
+Attribution Confidence: 98.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : The article mentions Aziz Akhannouch as the new Prime Minister of Morocco, which matches the target individual's profile. There are no adverse allegations or compliance concerns mentioned in the article, resulting in a risk score of 0. The nationality is verified as Morocco, but the date of birth is not mentioned in the article.
+
+Source 5 (ATTRIBUTED): Chef du gouvernement du Maroc — Wikipédia (https://fr.wikipedia.org/wiki/Chef_du_gouvernement_du_Maroc)
+Attribution Confidence: 92.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : L'article décrit Aziz Akhannouch comme le chef du gouvernement du Maroc, ce qui correspond à son rôle actuel. La date de naissance et la nationalité mentionnées dans l'article correspondent également à celles du profil cible. Aucune information adverse n'est mentionnée dans l'article.
+
+Source 6 (ATTRIBUTED): Aziz Akhannouch - Wikipedia (https://en.wikipedia.org/wiki/Aziz_Akhannouch)
+Attribution Confidence: 85.0% (Probable Attribution)
+AI Risk Score   : 40/100
+Reasoning       : The article provides a detailed biography of Aziz Akhannouch, including his birthdate, nationality, occupation, and political career. While the name and nationality match the target profile, the birthdate does not match. The article also mentions Akhannouch's role as Prime Minister of Morocco and his involvement in various controversies, including accusations of corruption. The context match score is 85 due to the presence of relevant information about Akhannouch's life and career. However, the final confidence score is 85.0 due to the discrepancy in the birthdate. The homonym risk is low, and the decision is probable attribution. The AI LLM score is 40, indicating a moderate level of adverse media presence.
+
+Source 1 (POTENTIAL HOMONYM CONTAMINATION - EXCLUDED): وثائقيات وتحقيقات بي بي سي - BBC News عربي (https://www.bbc.com/arabic/topics/c51nnzdeg9zt)
+Attribution Confidence: 0.0% (Rejected Attribution)
+Reasoning       : The article does not mention Aziz Akhannouch or any relevant information related to the target individual profile. The text appears to be a collection of URLs and image links from the BBC website, with no discernible connection to the target. Therefore, the attribution is rejected, and the risk score is set to 0.
+
+Source 2 (POTENTIAL HOMONYM CONTAMINATION - EXCLUDED): Political corruption: An introduction to the issues (https://www.cmi.no/publications/1040-political-corruption)
+Attribution Confidence: 0.0% (Rejected Attribution)
+Reasoning       : The article does not mention Aziz Akhannouch, and the context is about political corruption in general. There is no specific information about the target individual, and the location match is only due to a mention of Africa, which is not sufficient to establish a connection. Therefore, the attribution is rejected, and the risk score is set to 0.
+
+Source 3 (POTENTIAL HOMONYM CONTAMINATION - EXCLUDED): فساد مانا په English کې (https://lq.liwal.com?mtn_ltwn=%D9%81%D8%B3%D8%A7%D8%AF)
+Attribution Confidence: 0.0% (Rejected Attribution)
+Reasoning       : The article does not mention the target individual Aziz Akhannouch, and the content appears to be unrelated to the target profile. The text includes URLs, accountancy firm names, and other unrelated information, indicating a lack of relevance to the target individual.
+
+
+======================================================================
+END OF REPORT
+======================================================================

@@ -1,0 +1,39 @@
+======================================================================
+                  AML COMPLIANCE SCREENING REPORT
+======================================================================
+Generated At     : 2026-06-11 14:09:49
+Report ID        : 122
+Database         : PostgreSQL
+----------------------------------------------------------------------
+TARGET PROFILE
+Name             : Aziz Akhannouch
+DOB              : 1961-08-16
+Nationality      : Not Provided
+Context          : Confirmed Profile: Chef du Gouvernement du Royaume du Maroc based in Global. Summary: Moroccan politician
+----------------------------------------------------------------------
+RISK SCORING SUMMARY (50 / 50 Model)
+Final Score      : 19 / 100
+Risk Level       : LOW
+  Component A — OpenSanctions : 38.9 / 50
+  Component B — AI LLM Media  : 0 / 50
+PEP Match        : YES
+Sanction Match   : NO
+----------------------------------------------------------------------
+CROSS-LINGUAL SEARCH COVERAGE
+  English (EN) : 0 articles
+  French  (FR) : 0 articles
+  Arabic  (AR) : 0 articles
+----------------------------------------------------------------------
+PEP / SANCTIONS MATCHES
+- Entity   : Aziz Akhannouch (Score: 69.5%)
+  Datasets : wd_peps, ann_pep_positions, wd_categories, un_ga_protocol, wikidata, us_cia_world_leaders
+  Notes    : Moroccan politician
+----------------------------------------------------------------------
+DETECTED ADVERSE KEYWORDS
+No adverse keywords detected.
+----------------------------------------------------------------------
+LLM ANTI-HOMONYM & ADVERSE MEDIA RESOLUTION
+No adverse media verification triggered.
+======================================================================
+END OF REPORT
+======================================================================

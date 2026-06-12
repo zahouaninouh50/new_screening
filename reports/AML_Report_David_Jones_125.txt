@@ -1,0 +1,51 @@
+======================================================================
+                  AML COMPLIANCE SCREENING REPORT
+======================================================================
+Generated At     : 2026-06-11 14:18:37
+Report ID        : 125
+Database         : PostgreSQL
+----------------------------------------------------------------------
+TARGET PROFILE
+Name             : David Jones
+DOB              : 1952-03-22
+Nationality      : Not Provided
+Context          : Confirmed Profile: member of the 54th Parliament of the United Kingdom (2005-2010) based in Global. Summary: Welsh politician and MP (born 1952)
+----------------------------------------------------------------------
+RISK SCORING SUMMARY (50 / 50 Model)
+Final Score      : 37 / 100
+Risk Level       : MEDIUM
+  Component A — OpenSanctions : 75.0 / 50
+  Component B — AI LLM Media  : 0 / 50
+PEP Match        : YES
+Sanction Match   : YES
+----------------------------------------------------------------------
+CROSS-LINGUAL SEARCH COVERAGE
+  English (EN) : 0 articles
+  French  (FR) : 0 articles
+  Arabic  (AR) : 0 articles
+----------------------------------------------------------------------
+PEP / SANCTIONS MATCHES
+- Entity   : David Jones (Score: 97.18%)
+  Datasets : wd_peps, ann_pep_positions, ir_sanctions, wd_categories, everypolitician, wikidata
+  Notes    : Welsh politician and MP (born 1952)
+- Entity   : David Lloyd Jones (Score: 83.54%)
+  Datasets : wd_categories, wd_peps, wikidata, ann_pep_positions
+  Notes    : British judge (born 1952)
+- Entity   : David Jones (Score: 38.9%)
+  Datasets : us_sam_exclusions
+  Notes    : No description available.
+- Entity   : David Jones (Score: 84.9%)
+  Datasets : wd_categories, wikidata
+  Notes    : Australian politician and businessman
+- Entity   : David Jones (Score: 0.0%)
+  Datasets : us_sam_exclusions, us_hhs_exclusions
+  Notes    : (also Datom International)
+----------------------------------------------------------------------
+DETECTED ADVERSE KEYWORDS
+No adverse keywords detected.
+----------------------------------------------------------------------
+LLM ANTI-HOMONYM & ADVERSE MEDIA RESOLUTION
+No adverse media verification triggered.
+======================================================================
+END OF REPORT
+======================================================================

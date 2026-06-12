@@ -1,0 +1,134 @@
+======================================================================
+                  AML COMPLIANCE SCREENING REPORT
+======================================================================
+Generated At     : 2026-06-12 02:41:13
+Report ID        : 135
+Database         : PostgreSQL
+----------------------------------------------------------------------
+TARGET PROFILE
+Name             : Aziz Akhannouch
+DOB              : 1961-04-03
+Nationality      : MA
+Context          : Confirmed Profile: Prime Minister of Morocco based in Morocco. Summary: Prime Minister of Morocco, billionaire, president of Akwa Group, RNI leader.
+----------------------------------------------------------------------
+RISK SCORING SUMMARY (50 / 50 Model)
+Final Score      : 17 / 100
+Risk Level       : LOW
+  Component A — OpenSanctions : 35.0 / 50
+  Component B — AI LLM Media  : 0 / 50
+PEP Match        : YES
+Sanction Match   : NO
+----------------------------------------------------------------------
+CROSS-LINGUAL SEARCH COVERAGE
+  English (EN) : 3 articles
+  French  (FR) : 3 articles
+  Arabic  (AR) : 3 articles
+----------------------------------------------------------------------
+PEP / SANCTIONS MATCHES
+- Entity   : Aziz Akhannouch (Score: 100.0%)
+  Datasets : 
+  Notes    : Prime Minister of Morocco, billionaire, president of Akwa Group, RNI leader.
+----------------------------------------------------------------------
+DETECTED ADVERSE KEYWORDS
+- [EN] 'money laundering' (+10 pts)
+  Context: ...ely ignored conventional literature. example, uk developed economy robust democracy, yet london hub money laundering.45citenote-45 critique failures politics leading us financial crisis, stanford financial economist...
+- [EN] 'laundering' (+8 pts)
+  Context: ...nored conventional literature. example, uk developed economy robust democracy, yet london hub money laundering.45citenote-45 critique failures politics leading us financial crisis, stanford financial economist...
+- [EN] 'fraud' (+8 pts)
+  Context: ...nfluencepeddling "influence peddling", embezzlementwikiembezzlement "embezzlement", fraudwikifraud "fraud" well practices legal many countries, lobbyingwikilobbying "lobbying".1citenote-1 political corrupt...
+- [EN] 'fraudulent' (+8 pts)
+  Context: ...ipulation real estate fraud." given repeated anti-corruption campaigns prudent precaution move much fraudulent money possible overseas.37citenote-37 latin american countrieswikilatinamerica "latin america", cor...
+- [EN] 'corruption' (+10 pts)
+  Context: ...wordmark-en-25.svg free encyclopediastaticimagesmobilecopyrightwikipedia-tagline-en-25.svg contents corruption upload.wikimedia.orgwikipediacommonsthumbcc2mapofcountriesbycorruptionperceptionsindex28202529.svg5...
+- [EN] 'corrupt' (+8 pts)
+  Context: ...onperceptionsindex28202529.svg500px-mapofcountriesbycorruptionperceptionsindex28202529.svg.png less corrupt 90100 8089 7079 6069 5059 corrupt 4049 3039 2029 1019 09 data corruption form dishonestywikidishone...
+- [EN] 'bribery' (+8 pts)
+  Context: ...illicit benefits abuse power one's gain. corruption may involve activities like briberywikibribery "bribery", influence peddlingwikiinfluencepeddling "influence peddling", embezzlementwikiembezzlement "embez...
+- [EN] 'bribe' (+6 pts)
+  Context: ...ent members accountability. one common form police corruption soliciting accepting bribeswikibribe "bribe" exchange reporting organized drugwikiillegaldrugtrade "illegal drug trade" prostitutionwikiprostit...
+- [EN] 'embezzlement' (+10 pts)
+  Context: ...ibery", influence peddlingwikiinfluencepeddling "influence peddling", embezzlementwikiembezzlement "embezzlement", fraudwikifraud "fraud" well practices legal many countries, lobbyingwikilobbying "lobbying".1cite...
+- [EN] 'tax evasion' (+9 pts)
+  Context: ...an union" eurozonewikieurozone "eurozone". moreover, order strengthen active corruption prosecution tax evasion decade severely limited. german tax authorities instructed refuse disclosure bribe recipients' name...
+- [EN] 'smuggling' (+8 pts)
+  Context: ...an keith schoppa says bribery one tools chinese corruption, also included, "embezzlement, nepotism, smuggling, extortion, cronyism, kickbacks, deception, fraud, squandering public money, illegal business trans...
+- [EN] 'terrorist' (+10 pts)
+  Context: ...ganized crime", private military companieswikiprivatemilitarycompanies "private military companies" terrorist groupswikiterrorism "terrorism", without approval superiors.68citenote-68 result, many countries mi...
+- [EN] 'terrorism' (+10 pts)
+  Context: ...y companieswikiprivatemilitarycompanies "private military companies" terrorist groupswikiterrorism "terrorism", without approval superiors.68citenote-68 result, many countries military police forcewikimilitary...
+- [EN] 'sanctions' (+10 pts)
+  Context: ...ange grades decreases individuals perceive behavior objectionable, i.e. violation social norms fear sanctions regarding severity probability sanctions.100citenote-aa-100 healthcare corruption, abuse entrusted...
+- [EN] 'sanctioned' (+10 pts)
+  Context: ...diacommonsthumbbbdamboxglobecontent.svg60px-amboxglobecontent.svg.png "arms cash" done either state-sanctioned arms dealer, firm, state another party. regards simply good business partners political kindred all...
+- [EN] 'prosecuted' (+7 pts)
+  Context: ...pt gain greater punitive damageswikipunitivedamages "punitive damages" multiplied likelihood caught prosecuted.citation neededwikiwikipediacitationneeded "wikipediacitation needed" since high degree monopoly di...
+- [EN] 'prosecution' (+7 pts)
+  Context: ...osecutors, failing disclose relevant facts case, even giving clients advice commit crimes ways make prosecution difficult investigating authorities.77citenote-77 corporate criminologywikicriminology "criminology...
+- [EN] 'indicted' (+8 pts)
+  Context: ...ndwikifranc3a7oismitterrand "franois mitterrand" former french minister interior, charged, accused, indicted convicted illegal arms trading, tax fraud, embezzlement, money laundering, crimes.132citenote-trans...
+- [EN] 'arrested' (+8 pts)
+  Context: ...charlesmountbatten-windsor "charles mountbatten-windsor"s charities.59citenote-59 2022, four people arrested corruption european parliamentwikieuropeanparliament "european parliament". came known qatar corrup...
+- [EN] 'convicted' (+9 pts)
+  Context: ...ct judgeswikijudicialmisconduct "judicial misconduct", receiving giving bribes, improper sentencing convicted criminals, judicial activismwikijudicialactivism "judicial activism", bias hearing judgement argume...
+- [EN] 'investigation' (+5 pts)
+  Context: ...estment, "golden toilet" remained closed years due dysfunctionality subject lengthy anti-corruption investigation created and55citenote-archive.org5-55 local municipality even considered demolishing building one p...
+- [EN] 'kickback' (+7 pts)
+  Context: ...ikiirontriangleuspolitics "iron triangle us politics" judicialjudicial kickbackwikikickbackfinance "kickback finance" kleptocracywikikleptocracy "kleptocracy" local governmentwikicorruptioninlocalgovernment "...
+- [EN] 'insider trading' (+8 pts)
+  Context: ...re" influence peddlingwikiinfluencepeddling "influence peddling" insider tradingwikiinsidertrading "insider trading" iron trianglewikiirontriangleuspolitics "iron triangle us politics" judicialjudicial kickbackwikik...
+- [EN] 'scam' (+6 pts)
+  Context: ...oration "dummy corporation" shellwikishellcorporation "shell corporation" confidence trickwikiscam "scam" embezzlementwikiembezzlement "embezzlement" extortionwikiextortion "extortion" fraudwikifraud "fra...
+- [EN] 'extortion' (+8 pts)
+  Context: ...ay culture impunitywikiimpunity "impunity".32citenote-32 specific acts corruption include "bribery, extortion, embezzlement" system "corruption becomes rule rather exception."33citenote-33 scholars distinguish...
+- [EN] 'blackmail' (+7 pts)
+  Context: ...art systemic use corruption ends, example perpetrate corruption. bribery make officials susceptible blackmail extortion.citation neededwikiwikipediacitationneeded "wikipediacitation needed" embezzlement, theft...
+- [EN] 'corruption' (+10 pts)
+  Context: ...mobilecopyrightwikipedia-tagline-ar.svg ar.wikipedia.orgwikiactioneditredlink1 ar.wikipedia.orgwiki corruption ar.wikipedia.orgwiki ar.wikipedia.orgwiki ar.wikipedia.orgwiki ar.wikipedia.orgwiki ar.wikipedia.or...
+----------------------------------------------------------------------
+LLM ANTI-HOMONYM & ADVERSE MEDIA RESOLUTION
+Source 1 (ATTRIBUTED): Aziz Akhannouch - The World Economic Forum (https://www.weforum.org/people/aziz-akhannouch)
+Attribution Confidence: 94.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : The article text maps correctly to the target individual, Aziz Akhannouch, with a high degree of confidence. The text accurately describes his occupation, nationality, and roles in government and business. The only discrepancy is the lack of adverse compliance allegations, which forces the Risk Score to 0.
+
+Source 2 (ATTRIBUTED): Aziz Akhannouch - Simple English Wikipedia, the free encyclopedia (https://simple.wikipedia.org/wiki/Aziz_Akhannouch)
+Attribution Confidence: 77.5% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : Programmatic fallback attribution logic: final confidence is 77.5%. Decision: Confirmed Attribution. Name match: 100.0%. Occ match: 100.0%.
+
+Source 3 (ATTRIBUTED): Aziz Akhannouch (https://en.wikiquote.org/wiki/Aziz_Akhannouch)
+Attribution Confidence: 77.5% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : Programmatic fallback attribution logic: final confidence is 77.5%. Decision: Confirmed Attribution. Name match: 100.0%. Occ match: 100.0%.
+
+Source 4 (ATTRIBUTED): Prime Minister of Morocco - Wikipedia (https://en.wikipedia.org/wiki/Prime_Minister_of_Morocco)
+Attribution Confidence: 77.5% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : Programmatic fallback attribution logic: final confidence is 77.5%. Decision: Confirmed Attribution. Name match: 100.0%. Occ match: 100.0%.
+
+Source 5 (ATTRIBUTED): رئيس الوزراء المغربي عزيز أخنوش لن يسعى إلى ولاية جديدة بامتناعه عن ... (https://www.mc-doualiya.com/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20260208-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A3%D8%AE%D9%86%D9%88%D8%B4-%D9%84%D9%86-%D9%8A%D8%B3%D8%B9%D9%89-%D8%A5%D9%84%D9%89-%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A8%D8%A7%D9%85%D8%AA%D9%86%D8%A7%D8%B9%D9%87-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D8%B4%D8%AD-%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%AD%D8%B2%D8%A8%D9%87)
+Attribution Confidence: 92.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : The article text matches the target individual's profile, with a high degree of confidence. The text mentions Aziz Akhannouch as the Prime Minister of Morocco, which aligns with the target profile. The extracted DOB and nationality also match the target profile. However, there are no adverse compliance allegations or legal charges mentioned in the article, so the risk score is set to 0.
+
+Source 6 (ATTRIBUTED): عزيز أخنوش - ويكيبيديا (https://ar.wikipedia.org/wiki/%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A3%D8%AE%D9%86%D9%88%D8%B4)
+Attribution Confidence: 92.0% (Confirmed Attribution)
+AI Risk Score   : 0/100
+Reasoning       : The article text matches the target individual's profile with high confidence. The biography timeline, country, professional associations, and operational industry mentioned in the article text align with the verified target profile. There are no adverse compliance allegations, legal charges, corruption, or sanction events mentioned in the article.
+
+Source 1 (POTENTIAL HOMONYM CONTAMINATION - EXCLUDED): Aziz Akhannouch | C-SPAN.org (https://www.c-span.org/person/aziz-akhannouch/141806)
+Attribution Confidence: 0.0% (Rejected Attribution - Low Confidence)
+Reasoning       : [OVERRIDE: Attribution confidence 0.0% is below 75% threshold.] The article text does not provide any information about Aziz Akhannouch's date of birth, nationality, or occupation beyond what is already known. However, the text does not match the verified target profile as it does not mention the target's organization or employer. Furthermore, the article is a generic C-SPAN profile page with no adverse allegations or compliance risks. Therefore, the final confidence is set to 0.0, and the decision is 'Rejected Attribution'.
+
+Source 2 (POTENTIAL HOMONYM CONTAMINATION - EXCLUDED): Corruption - Wikipedia (https://en.wikipedia.org/wiki/Corruption)
+Attribution Confidence: 50.83% (Rejected Attribution - Low Confidence)
+Reasoning       : [OVERRIDE: Attribution confidence 50.83% is below 75% threshold.] Programmatic fallback attribution logic: final confidence is 50.83%. Decision: Probable Attribution. Name match: 0.0%. Occ match: 66.66666666666666%.
+
+Source 3 (POTENTIAL HOMONYM CONTAMINATION - EXCLUDED): فساد - ويكيبيديا (https://ar.wikipedia.org/wiki/%D9%81%D8%B3%D8%A7%D8%AF)
+Attribution Confidence: 0.0% (Rejected Attribution - Low Confidence)
+Reasoning       : [OVERRIDE: Attribution confidence 0.0% is below 75% threshold.] Programmatic fallback attribution logic: final confidence is 0.0%. Decision: Rejected Attribution. Name match: 0.0%. Occ match: 0.0%.
+
+
+======================================================================
+END OF REPORT
+======================================================================

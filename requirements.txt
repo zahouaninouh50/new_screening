@@ -1,9 +1,20 @@
+# Web UI & Visualization
 streamlit>=1.30.0
+pandas>=2.0.0
+
+# API Clients
 tavily-python>=0.3.0
 groq>=0.4.0
+
+# Network & Web Scraping
+requests>=2.31.0
 beautifulsoup4>=4.12.0
+
+# Database & Environment
 psycopg2-binary>=2.9.0
 python-dotenv>=1.0.0
-requests>=2.31.0
-numpy>=1.20.0
-pandas>=2.0.0
+
+# Fuzzy name matching (local PEP/sanctions fallback)
+thefuzz>=0.22.0
+langdetect>=1.0.9
+plotly>=6.8.0

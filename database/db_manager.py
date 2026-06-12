@@ -8,7 +8,7 @@ import os
 import sqlite3
 import json
 import logging
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
 from dotenv import load_dotenv
 
 # Set up logging
@@ -169,6 +169,8 @@ class DBManager:
             sanctions_found BOOLEAN DEFAULT FALSE,
             pep_details JSONB,
             final_score INTEGER NOT NULL,
+            opensanctions_score INTEGER DEFAULT 0,
+            ai_llm_score INTEGER DEFAULT 0,
             risk_level VARCHAR(50) NOT NULL,
             anti_homonym_explanation TEXT,
             created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
@@ -202,6 +204,14 @@ class DBManager:
                     run_query = run_query.replace("SERIAL PRIMARY KEY", "INTEGER PRIMARY KEY AUTOINCREMENT")
                     run_query = run_query.replace("JSONB", "TEXT")
                 cursor.execute(run_query)
+            
+            # Migrations to add columns to existing table
+            for col in ["opensanctions_score", "ai_llm_score"]:
+                try:
+                    cursor.execute(f"ALTER TABLE risk_reports ADD COLUMN {col} INTEGER DEFAULT 0;")
+                except Exception:
+                    if not self.use_sqlite and conn:
+                        conn.rollback()
             conn.commit()
             cursor.close()
             logger.info("Database schemas initialized successfully.")
@@ -234,17 +244,18 @@ class DBManager:
         return self.execute_write(sql, (entity_id, depth, query, url, content))
 
     def insert_risk_report(self, entity_id: int, pep_status: bool, sanctions_found: bool, 
-                           pep_details: dict, final_score: int, risk_level: str, explanation: str) -> int:
+                           pep_details: dict, final_score: int, opensanctions_score: int, ai_llm_score: int,
+                           risk_level: str, explanation: str) -> int:
         """
         Insert risk report.
         """
         pep_details_str = json.dumps(pep_details)
         sql = """
-        INSERT INTO risk_reports (entity_id, pep_status, sanctions_found, pep_details, final_score, risk_level, anti_homonym_explanation)
-        VALUES (%s, %s, %s, %s, %s, %s, %s)
+        INSERT INTO risk_reports (entity_id, pep_status, sanctions_found, pep_details, final_score, opensanctions_score, ai_llm_score, risk_level, anti_homonym_explanation)
+        VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s)
         RETURNING id;
         """
-        return self.execute_write(sql, (entity_id, pep_status, sanctions_found, pep_details_str, final_score, risk_level, explanation))
+        return self.execute_write(sql, (entity_id, pep_status, sanctions_found, pep_details_str, final_score, opensanctions_score, ai_llm_score, risk_level, explanation))
 
     def insert_detected_keyword(self, report_id: int, keyword: str, points: int, context: str) -> int:
         """
@@ -290,7 +301,7 @@ class DBManager:
         # Get report and entity info
         report_query = """
         SELECT r.id, r.pep_status, r.sanctions_found, r.pep_details, r.final_score, r.risk_level, r.anti_homonym_explanation, r.created_at,
-               e.id, e.full_name, e.date_of_birth, e.nationality, e.additional_context
+               e.id, e.full_name, e.date_of_birth, e.nationality, e.additional_context, r.opensanctions_score, r.ai_llm_score
         FROM risk_reports r
         JOIN entities e ON r.entity_id = e.id
         WHERE r.id = %s;
@@ -318,6 +329,8 @@ class DBManager:
             "risk_level": r_row[5],
             "anti_homonym_explanation": r_row[6],
             "created_at": r_row[7],
+            "opensanctions_score": r_row[13] if len(r_row) > 13 else 0,
+            "ai_llm_score": r_row[14] if len(r_row) > 14 else 0,
             "entity": {
                 "id": r_row[8],
                 "full_name": r_row[9],
@@ -359,3 +372,186 @@ class DBManager:
         ]
         
         return report_data
+
+    # ==========================================================================
+    #  CACHE MANAGEMENT METHODS (7-day TTL)
+    # ==========================================================================
+
+    def check_entity_cache(self, full_name: str, dob: str = None, nationality: str = None) -> tuple:
+        """
+        Search for an existing entity in the database matching name + dob + nationality.
+        Returns (entity_id, created_at as timezone-aware datetime) if found, else (None, None).
+        The match on dob and nationality uses IS NULL / IS NOT NULL logic to handle optional fields.
+        """
+        query = """
+        SELECT e.id, r.created_at
+        FROM entities e
+        JOIN risk_reports r ON r.entity_id = e.id
+        WHERE LOWER(e.full_name) = LOWER(%s)
+          AND (e.date_of_birth = %s OR (e.date_of_birth IS NULL AND %s IS NULL))
+          AND (e.nationality = %s OR (e.nationality IS NULL AND %s IS NULL))
+        ORDER BY r.created_at DESC
+        LIMIT 1;
+        """
+        rows = self.execute_read(query, (full_name, dob, dob, nationality, nationality))
+        if not rows:
+            return (None, None)
+
+        entity_id = rows[0][0]
+        raw_ts = rows[0][1]
+
+        # Normalise the timestamp to a timezone-aware UTC datetime
+        if isinstance(raw_ts, str):
+            # SQLite stores timestamps as strings
+            try:
+                raw_ts = datetime.fromisoformat(raw_ts)
+            except ValueError:
+                raw_ts = datetime.strptime(raw_ts, "%Y-%m-%d %H:%M:%S")
+
+        if isinstance(raw_ts, datetime):
+            if raw_ts.tzinfo is None:
+                # Assume UTC if no timezone info
+                raw_ts = raw_ts.replace(tzinfo=timezone.utc)
+
+        return (entity_id, raw_ts)
+
+    def get_cached_report(self, entity_id: int) -> dict:
+        """
+        Build and return the full report dictionary for an entity from the database.
+        The structure mirrors the dict returned by run_screening_pipeline so that
+        the caller can use it transparently.
+        """
+        report_data = self.get_report_details_by_entity(entity_id)
+        if not report_data:
+            return {}
+
+        # Map internal DB structure to the pipeline report structure
+        report = {
+            "report_id": report_data.get("report_id"),
+            "name": report_data.get("entity", {}).get("full_name"),
+            "dob": report_data.get("entity", {}).get("dob"),
+            "nationality": report_data.get("entity", {}).get("nationality"),
+            "context": report_data.get("entity", {}).get("additional_context"),
+            "pep_status": report_data.get("pep_status", False),
+            "sanctions_found": report_data.get("sanctions_found", False),
+            "pep_details": report_data.get("pep_details", {"matches": []}),
+            "final_score": report_data.get("final_score", 0),
+            "risk_level": report_data.get("risk_level", "UNKNOWN"),
+            "explanations": report_data.get("anti_homonym_explanation", ""),
+            "keywords": [
+                {
+                    "keyword": kw.get("keyword"),
+                    "points": kw.get("points"),
+                    "snippet": kw.get("context", "")
+                }
+                for kw in report_data.get("detected_keywords", [])
+            ],
+            "searches": report_data.get("searches", []),
+            "timestamp": str(report_data.get("created_at", "")),
+            "db_mode": "SQLite Fallback" if self.use_sqlite else "PostgreSQL",
+            "cache_hit": True
+        }
+        return report
+
+    def get_report_details_by_entity(self, entity_id: int) -> dict:
+        """
+        Retrieve the latest full investigation report for a given entity_id.
+        """
+        report_query = """
+        SELECT r.id, r.pep_status, r.sanctions_found, r.pep_details, r.final_score,
+               r.risk_level, r.anti_homonym_explanation, r.created_at,
+               e.id, e.full_name, e.date_of_birth, e.nationality, e.additional_context
+        FROM risk_reports r
+        JOIN entities e ON r.entity_id = e.id
+        WHERE e.id = %s
+        ORDER BY r.created_at DESC
+        LIMIT 1;
+        """
+        r_rows = self.execute_read(report_query, (entity_id,))
+        if not r_rows:
+            return {}
+
+        r_row = r_rows[0]
+        pep_details = {}
+        if r_row[3]:
+            try:
+                pep_details = json.loads(r_row[3]) if isinstance(r_row[3], str) else r_row[3]
+            except Exception:
+                pep_details = {"raw": str(r_row[3])}
+
+        report_data = {
+            "report_id": r_row[0],
+            "pep_status": bool(r_row[1]),
+            "sanctions_found": bool(r_row[2]),
+            "pep_details": pep_details,
+            "final_score": r_row[4],
+            "risk_level": r_row[5],
+            "anti_homonym_explanation": r_row[6],
+            "created_at": r_row[7],
+            "entity": {
+                "id": r_row[8],
+                "full_name": r_row[9],
+                "dob": r_row[10],
+                "nationality": r_row[11],
+                "additional_context": r_row[12]
+            }
+        }
+
+        searches_query = """
+        SELECT query_string, scraped_url, scraped_content, created_at
+        FROM searches
+        WHERE entity_id = %s;
+        """
+        s_rows = self.execute_read(searches_query, (entity_id,))
+        report_data["searches"] = [
+            {
+                "query": row[0],
+                "url": row[1],
+                "content": row[2][:300] + "..." if row[2] and len(row[2]) > 300 else row[2],
+                "created_at": row[3]
+            } for row in s_rows
+        ]
+
+        keywords_query = """
+        SELECT keyword, risk_points, context_snippet
+        FROM detected_keywords
+        WHERE report_id = %s;
+        """
+        k_rows = self.execute_read(keywords_query, (r_row[0],))
+        report_data["detected_keywords"] = [
+            {
+                "keyword": row[0],
+                "points": row[1],
+                "context": row[2]
+            } for row in k_rows
+        ]
+
+        return report_data
+
+    def clear_entity_data(self, entity_id: int) -> None:
+        """
+        Delete all child records linked to the entity (searches, risk_reports,
+        detected_keywords). The ON DELETE CASCADE constraints handle the keyword
+        cleanup automatically when risk_reports rows are deleted.
+        The entity row itself is preserved so we can reuse its primary key.
+        """
+        # Delete risk_reports (cascades to detected_keywords)
+        delete_reports = "DELETE FROM risk_reports WHERE entity_id = %s;"
+        self.execute_write(delete_reports, (entity_id,))
+
+        # Delete searches
+        delete_searches = "DELETE FROM searches WHERE entity_id = %s;"
+        self.execute_write(delete_searches, (entity_id,))
+
+        logger.info(f"Cache cleared for entity_id={entity_id}: stale risk_reports and searches deleted.")
+
+    def update_entity_timestamp(self, entity_id: int) -> None:
+        """
+        Refresh the created_at column of the entity row to the current UTC time.
+        This is used after a successful re-screening of an expired cache entry
+        so that the 7-day TTL window resets from now.
+        """
+        now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+        query = "UPDATE entities SET created_at = %s WHERE id = %s;"
+        self.execute_write(query, (now_utc, entity_id))
+        logger.info(f"Timestamp refreshed for entity_id={entity_id} -> {now_utc}")

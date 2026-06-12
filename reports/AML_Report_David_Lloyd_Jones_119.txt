@@ -1,0 +1,51 @@
+======================================================================
+                  AML COMPLIANCE SCREENING REPORT
+======================================================================
+Generated At     : 2026-06-11 13:48:38
+Report ID        : 119
+Database         : PostgreSQL
+----------------------------------------------------------------------
+TARGET PROFILE
+Name             : David Lloyd Jones
+DOB              : 1952-01-31
+Nationality      : Not Provided
+Context          : Confirmed Profile: Justice of the Supreme Court of the United Kingdom (2022-) based in Global. Summary: British judge (born 1952)
+----------------------------------------------------------------------
+RISK SCORING SUMMARY (50 / 50 Model)
+Final Score      : 37 / 100
+Risk Level       : MEDIUM
+  Component A — OpenSanctions : 75.0 / 50
+  Component B — AI LLM Media  : 0 / 50
+PEP Match        : YES
+Sanction Match   : YES
+----------------------------------------------------------------------
+CROSS-LINGUAL SEARCH COVERAGE
+  English (EN) : 0 articles
+  French  (FR) : 0 articles
+  Arabic  (AR) : 0 articles
+----------------------------------------------------------------------
+PEP / SANCTIONS MATCHES
+- Entity   : David Jones (Score: 32.44%)
+  Datasets : wikidata, ann_pep_positions, ir_sanctions, wd_peps, everypolitician, wd_categories
+  Notes    : Welsh politician and MP (born 1952)
+- Entity   : David Lloyd Jones (Score: 66.9%)
+  Datasets : wikidata, ann_pep_positions, wd_peps, wd_categories
+  Notes    : British judge (born 1952)
+- Entity   : David Jones (Score: 22.14%)
+  Datasets : us_sam_exclusions
+  Notes    : No description available.
+- Entity   : David Jones (Score: 25.74%)
+  Datasets : wikidata, wd_categories
+  Notes    : Australian politician and businessman
+- Entity   : David Jones (Score: 0.0%)
+  Datasets : us_hhs_exclusions, us_sam_exclusions
+  Notes    : (also Datom International)
+----------------------------------------------------------------------
+DETECTED ADVERSE KEYWORDS
+No adverse keywords detected.
+----------------------------------------------------------------------
+LLM ANTI-HOMONYM & ADVERSE MEDIA RESOLUTION
+No adverse media verification triggered.
+======================================================================
+END OF REPORT
+======================================================================

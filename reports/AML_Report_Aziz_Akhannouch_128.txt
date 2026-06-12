@@ -1,0 +1,39 @@
+======================================================================
+                  AML COMPLIANCE SCREENING REPORT
+======================================================================
+Generated At     : 2026-06-12 01:34:35
+Report ID        : 128
+Database         : PostgreSQL
+----------------------------------------------------------------------
+TARGET PROFILE
+Name             : Aziz Akhannouch
+DOB              : 1961-04-03
+Nationality      : MA
+Context          : Confirmed Profile: Unknown based in MA. Summary: Prime Minister of Morocco since September 2021; businessman and head of the RNI party.
+----------------------------------------------------------------------
+RISK SCORING SUMMARY (50 / 50 Model)
+Final Score      : 12 / 100
+Risk Level       : LOW
+  Component A — OpenSanctions : 25 / 50
+  Component B — AI LLM Media  : 0 / 50
+PEP Match        : YES
+Sanction Match   : NO
+----------------------------------------------------------------------
+CROSS-LINGUAL SEARCH COVERAGE
+  English (EN) : 0 articles
+  French  (FR) : 0 articles
+  Arabic  (AR) : 0 articles
+----------------------------------------------------------------------
+PEP / SANCTIONS MATCHES
+- Entity   : Aziz Akhannouch (Score: 84.79%)
+  Datasets : wd_peps, ann_pep_positions, wikidata
+  Notes    : Prime Minister of Morocco since September 2021; businessman and head of the RNI party.
+----------------------------------------------------------------------
+DETECTED ADVERSE KEYWORDS
+No adverse keywords detected.
+----------------------------------------------------------------------
+LLM ANTI-HOMONYM & ADVERSE MEDIA RESOLUTION
+No adverse media verification triggered.
+======================================================================
+END OF REPORT
+======================================================================
